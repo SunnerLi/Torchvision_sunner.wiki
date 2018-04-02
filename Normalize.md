@@ -25,3 +25,11 @@ sunnertransforms.Normalize(     # The range will squeeze in [-1.007, 1.007]
 )   
 sunnertransforms.Normalize()    # The range will squeeze in [-1, 1]
 ```
+
+You can also un-normalize the image:
+```python
+batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Compose([
+    sunnertransforms.UnNormalize(),     # usual unnormalization
+    sunnertransforms.Transpose(sunnertransforms.BCHW2BHWC),
+]))
+```
