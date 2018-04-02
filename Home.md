@@ -62,6 +62,14 @@ The wrapper of usual `Dataloader`, but it can know the whole number of batch!
 loader = sunnerData.ImageLoader(dataset, batch_size=32, shuffle=False, num_workers = 2)
 ```
 
+Transfer the tensor into numpy, and it's similar to the usage of `ImageDataset`!
+```python
+batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Compose([
+    sunnertransforms.UnNormalize([127., 127., 127.], [127., 127., 127.]),
+    sunnertransforms.Transpose(sunnertransforms.BCHW2BHWC),
+]))
+```
+
 Notice
 ---
 * This package provides two backend image processing library working: opencv and skimage. Since the opencv can show the continuous image easily, the default library we use is opencv. On the contrary, the installation of opencv is tedious. You can choose skimage to become the backend library while it can be easily installed. 
