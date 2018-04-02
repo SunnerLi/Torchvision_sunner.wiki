@@ -57,6 +57,10 @@ dataset = sunnerData.ImageDataset(
 )
 ```
 
+The wrapper of usual `Dataloader`, but it can know the whole number of batch!
+```python
+loader = sunnerData.ImageLoader(dataset, batch_size=32, shuffle=False, num_workers = 2)
+```
 
 Notice
 ---
