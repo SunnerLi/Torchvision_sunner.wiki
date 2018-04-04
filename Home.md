@@ -1,4 +1,4 @@
-# Torchvision_sunner
+# torchvision_sunner
 ### The flexible extension of torchvision toward multiple image space
 
 [![Packagist](https://img.shields.io/badge/Version-18.4.4-yellow.svg)]()
