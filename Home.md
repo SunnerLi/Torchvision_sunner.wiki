@@ -13,7 +13,7 @@
 
 Pytorch issue
 ---
-After the updating in 5/14, this repo also support pytorch with version `0.4.0`!!! Please check the difference in the example code and tutorial. This wrapper can still support with pytorch `0.3.0+`.    
+After the updating in 5/14, this repo also support pytorch with version `0.4.0`!!! Please check the difference in the example code and tutorial. This wrapper can still support with pytorch `0.3.0+`. If you have any problem while you use pytorch `0.4.0`, please inform me.        
 
 Motivation
 ---
