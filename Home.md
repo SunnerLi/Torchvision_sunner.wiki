@@ -2,7 +2,7 @@
 
 ### The flexible extension of torchvision toward multiple image space 
 
-[![Packagist](https://img.shields.io/badge/Version-18.4.4-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Version-18.5.14-yellow.svg)]()
 [![Packagist](https://img.shields.io/badge/Pytorch-0.3.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
