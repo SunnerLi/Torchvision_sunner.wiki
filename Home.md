@@ -11,6 +11,10 @@
 
 ![](https://github.com/SunnerLi/Torchvision_sunner/blob/master/logo.png)
 
+Update
+---
+The Torchvision_sunner package has moved to [gitlab](https://gitlab.com/SunnerLi/Torchvision_sunner) already! The github only supply the stable version. If you want to use the latest version, you should visit [gitlab](https://gitlab.com/SunnerLi/Torchvision_sunner) main page!
+
 Pytorch issue
 ---
 After the updating in 5/14, this repo also support pytorch with version `0.4.0`!!! Please check the difference in the example code and tutorial. This wrapper can still support with pytorch `0.3.0+`. If you have any problem while you use pytorch `0.4.0`, please inform me.        
